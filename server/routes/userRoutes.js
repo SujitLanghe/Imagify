@@ -1,5 +1,4 @@
 import express from 'express'
-import  from from "form-data";
 import { registerUser,loginUser, userCredits, paymentRazorpay, verifyRazorpay } from "../controllers/userController.js";
 import userAuth from '../middlewares/auth.js';
 
